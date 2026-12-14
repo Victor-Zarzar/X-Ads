@@ -66,7 +66,7 @@
 
 ### Option A: From the Browser
 
-1. Open `https://YOUR-USERNAME.github.io/XoAds/` in Google Chrome or Microsoft Edge (desktop).
+1. Open `https://Victor-Zarzar.github.io/XoAds/` in Google Chrome or Microsoft Edge (desktop).
 2. Connect the board, click install, and select the serial port.
 
 ### Option B: From the Terminal
@@ -74,7 +74,7 @@
 #### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/XoAds
+git clone https://github.com/Victor-Zarzar/XoAds
 cd XoAds
 ```
 
@@ -173,4 +173,4 @@ License to be determined, pending permission from the original project's author.
 - [DáUmBlock](https://github.com/celobytes/DaUmBlock) by celobytes: original project
 - [Pi-hole](https://pi-hole.net/): inspiration
 - AdGuard, URLHaus, and HaGeZi: blocklists
-- Maintained by [@YOUR-USERNAME](https://github.com/YOUR-USERNAME)
+- Maintained by [@Victor-Zarzar](https://github.com/Victor-Zarzar)
